@@ -1,0 +1,20 @@
+baseURL: "https://puneeth-r.github.io/"
+locale: "en-us"
+title: "Puneeth R Blogs"
+theme: ["PaperMod"]
+
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  mainSections: ["history"]
+  homeInfoParams:
+    Title: "Hi, I'm Puneeth R"
+    Content: "Notes, essays, and things I want to share."
+
+menu:
+  main:
+    - identifier: history
+      name: History
+      url: /history/
+      weight: 20
