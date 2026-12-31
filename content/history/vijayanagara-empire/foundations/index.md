@@ -1,5 +1,5 @@
 ---
-title: "Foundations of Vijayanagara Empire: A Story of Survival, Foresight, and Strategy"
+title: "Before Hampi: How the Vijayanagara Empire Was Born"
 date: 2027-01-01T00:00:00+05:30
 draft: false
 tags: ["Vijayanagara Empire", "Indian History", "Karnataka History", "Hoysalas", "Vidyaranya", "Kampili"]
