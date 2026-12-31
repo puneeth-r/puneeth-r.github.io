@@ -24,19 +24,20 @@ To see why a strong, united Hindu empire in the South became so necessary in the
 * **Mahmud of Ghazni (1000–1027 CE):** Mahmud raided northwestern India seventeen times—most famously attacking the Somnath temple. His raids drained huge amounts of wealth and showed how easily fast-moving cavalry could beat smaller, divided local kingdoms.
 * **Muhammad of Ghori (1191–1192 CE):** Unlike Ghazni, who came to loot and leave, Ghori came to stay. After defeating Prithviraj Chauhan in 1192, his generals took over the northern plains and set up the **Delhi Sultanate (1206)**.
 * **Alauddin Khilji and Malik Kafur (1296–1311 CE):** For almost a hundred years, the Vindhya mountains kept South India safe from Delhi. That ended in **1296**, when Alauddin Khilji led a surprise attack across the mountains and raided **Devagiri** (the capital of the Yadavas). Later, as Sultan, he sent his general **Malik Kafur** on fast military campaigns across the South (1307–1311). Using Devagiri as his supply base, Kafur forced the **Yadavas of Devagiri** to surrender, broke through the massive walls of the **Kakatiyas of Warangal** (1309–1310), defeated **Hoysala Vira Ballala III** at Dvarasamudra (1311), and raided all the way down to **Madurai**.
-* **The Tughluq Takeovers (1318–1327 CE):** Malik Kafur had mostly been happy with taking gold and tribute. But the rulers who came after Alauddin—especially **Muhammad bin Tughluq**—wanted direct control. Devagiri was taken over in 1318, Warangal fell for good in 1323, and by the late 1320s, a harsh independent **Madurai Sultanate** had been set up in the Tamil region.
+* **From Raids to Direct Rule (1318–1335 CE):** Malik Kafur had mostly been happy with taking gold and tribute. But the rulers who came after Alauddin wanted direct control. Alauddin’s son, **Mubarak Shah Khilji**, annexed Devagiri in **1318**. Soon after, the new **Tughluq dynasty** took over in Delhi—Prince Ulugh Khan (later **Muhammad bin Tughluq**) annexed Warangal for good in **1323**, and by **1335**, a rebellious Tughluq governor had set up the harsh, independent **Madurai Sultanate** in the Tamil region.
 
-One by one, the old southern kingdoms—who had spent centuries fighting each other—fell apart. It became painfully clear that small, divided kingdoms couldn't survive anymore. South India needed one strong, united empire to hold the line.
+
+One by one, the old southern kingdoms fell, until only the Hoysalas were left. It became painfully clear that small, divided kingdoms couldn't survive anymore. South India needed one strong, united empire to hold the line.
 
 ---
 
 ## 2. The Spark at the Tungabhadra: Kampilideva and Kumara Ramanatha
 
-The first real stand against Delhi’s southern push came from a small, fiercely independent kingdom called **Kampili** (around modern Kampili, Kummata, and Anegundi on the Tungabhadra River).
+One of the boldest stands against Delhi’s southern push came from a small, fiercely independent kingdom called **Kampili** (around modern Kampili, Kummata, and Anegundi on the Tungabhadra River).
 
 Around **1326–1327 CE**, Muhammad bin Tughluq’s rebel nephew, Baha-ud-din Gushtasp, ran south and asked **Kampilideva** for shelter. Unlike the bigger kings who had surrendered to save themselves, Kampilideva and his famous son, **Kumara Ramanatha** (*Gandu-gali Kumara Rama*), refused to hand over a guest who had come to them for protection.
 
-* **Early Wins Against Delhi:** Both Persian historians of that time (like Isami and Ibn Battuta) and later Kannada poems (like Nanjunda Kavi’s *Kumara Ramanatha Sangatya*) tell us that Kampilideva and Kumara Ramanatha **beat back Tughluq’s armies at first**. Using the rocky, boulder-filled hills around Kummata and Hosamaledurga, they trapped Delhi’s heavy cavalry and defeated the first two armies sent after them.
+* **Early Wins Against Delhi:** Travellers and writers of that time (like Isami and Ibn Battuta) and later Kannada poems (like Nanjunda Kavi’s *Kumara Ramanatha Sangatya*) tell us that Kampilideva and Kumara Ramanatha **beat back Tughluq’s armies at first**. Using the rocky, boulder-filled hills around Kummata and Hosamaledurga, they trapped Delhi’s heavy cavalry and defeated the first two armies sent after them.
 * **The Final Stand (1327):** Tughluq had to gather a massive third army from across the Deccan to finally surround Kampili and cut off its food. Knowing they couldn't win, Kampilideva made sure Gushtasp escaped safely to the Hoysala king. The royal women performed *jauhar*, and Kampilideva and Kumara Ramanatha rode out to die fighting.
 
 Even though Kampili fell, their bravery left two huge lessons for **Harihara I and Bukka I** (the Sangama brothers, who worked as top officers and treasurers in Kampilideva’s court):
@@ -50,7 +51,7 @@ Even though Kampili fell, their bravery left two huge lessons for **Harihara I a
 
 If Kampili lit the spark, **Hoysala King Vira Ballala III** (who ruled from 1291 to 1342/43) was the one who made sure the fire didn't go out.
 
-Having survived Malik Kafur’s 1311 raid and watched Devagiri, Warangal, and Kampili fall, Ballala III realized that his old capital, Dvarasamudra (Halebidu), sat on open plains and was too easy to attack. In the 1330s, he moved his focus north to the rocky Tungabhadra valley and built up a fortified base at **Virupakshapattana / Hosapattana** (Hampi). He was so involved in building up this area that the later historian Firishtah actually gave "Ballala Deva" credit for founding the city of Vijayanagara.
+Having survived Malik Kafur’s 1311 raid and watched Devagiri, Warangal, and Kampili fall, Ballala III realized that his old capital, Dvarasamudra (Halebidu), sat on open plains and was too easy to attack. He also knew when not to fight: when Gushtasp reached him from Kampili, he is generally said to have handed him over to Delhi rather than risk the same fate. In the 1330s, he moved his focus north to the rocky Tungabhadra valley and built up a fortified base at **Virupakshapattana / Hosapattana** (Hampi). He was so involved in building up this area that the later historian Firishtah actually gave "Ballala Deva" credit for founding the city of Vijayanagara.
 
 ### Splitting the Fight and Mentoring Harihara & Bukka
 
@@ -87,7 +88,7 @@ The *Parashara-Madhaviya* wasn't just a religious book—it was a practical hand
 
 Old inscriptions and Sringeri *matha* records (*kaditas*) show something really admirable about Madhavacharya’s life. He didn't walk away from politics while the new kingdom was still weak. He stayed on as a householder, minister, and advisor through the tough early years under **Harihara I and Bukka I**.
 
-Only after the empire was stable and safely in the hands of the capable Sangama brothers did Madhavacharya give up his worldly post, take ***sannyasa*** under the Sringeri guru Vidyatirtha, and become **Vidyaranya**. After spending some time in Varanasi, Bukka I invited him back to Sringeri, where he eventually became the head (Jagadguru) of the Sringeri *peetha* until his passing in **1386 CE**.
+Only after the empire was stable and safely in the hands of the capable Sangama brothers did Madhavacharya give up his worldly post, take ***sannyasa*** under the Sringeri guru Vidyatirtha, and become **Vidyaranya**. After he had spent some time in Varanasi, Bukka I invited him back to Sringeri, where he eventually became the head (Jagadguru) of the Sringeri *peetha* until his passing in **1386 CE**.
 
 ---
 
@@ -104,19 +105,20 @@ The Vijayanagara Empire wasn't built by luck or by just one person. It came toge
 
 ## Sources & Further Reading
 
-### Primary Sources (Inscriptions & Old Chronicles)
+### Primary Sources
+- **Amir Khusrau, *Khaza'in-ul-Futuh* (c. 1311)** — Contemporary court account of Alauddin Khilji’s and Malik Kafur’s southern campaigns.
+- **Abdul Malik Isami, *Futuh-us-Salatin* (1350)** — Contemporary Deccan chronicle written at the Bahmani court, covering the Delhi invasions and the rise of Harihara and Bukka.
+- **Ibn Battuta, *Rihla* (c. 1355)** — Eyewitness account of Muhammad bin Tughluq’s court (1334–1342) and a near-contemporary account of the fall of Kampili (1327), gathered from Kampili’s captured princes living in Delhi.
+- **Ziauddin Barani, *Tarikh-i-Firuz Shahi* (c. 1357)** — Contemporary Delhi Sultanate chronicle detailing the Khilji and Tughluq Deccan campaigns.
+- **Sringeri Inscriptions (1346 & 1386)** — *Epigraphia Carnatica* (Vol. VI, Sg. 1) recording the Sangama brothers’ 1346 celebration at Sringeri, and Harihara II’s 1386 copper-plate grant (*Mysore Archaeological Report*, 1916) marking Vidyaranya’s passing.
+- **Madhavacharya, *Parashara-Madhaviya* (mid-14th century)** — Legal and administrative digest in which Madhava identifies himself as minister (*amātya*) to Bukka I.
+- **Nanjunda Kavi, *Paradara Sodara Ramana Charite* (16th century)** — Kannada literary work preserving the popular memory of Kampilideva and Kumara Ramanatha.
 
-* **The 1346 Sringeri Stone Inscription** (*Epigraphia Carnatica*, Vol. VI, Sg. 1) — Records the Sangama brothers celebrating their rule at Sringeri and continuing Hoysala traditions.
-* **The 1386 Sringeri Copper-Plate Grant of Harihara II** (*Mysore Archaeological Report*, 1916) — Records the passing of Vidyaranya and the grant of *Vidyaranyapura*.
-* **Madhavacharya, *Parashara-Madhaviya*** — Madhavacharya’s own words describing his role as minister to Bukka I, along with his rules for administration and economy.
-* **Ziauddin Barani, *Tarikh-i-Firuz Shahi* (c. 1357)** & **Isami, *Futuh-us-Salatin* (1359)** — 14th-century Persian histories covering the Khilji and Tughluq invasions, Kampili’s stand, and the rise of Harihara and Bukka.
-* **Ibn Battuta, *Rihla* (c. 1355)** — Eyewitness account of the fall of Kampili (1327) and Muhammad bin Tughluq’s rule.
-* **Nanjunda Kavi, *Kumara Ramanatha Sangatya* (c. 1525)** — Famous Kannada poetic work celebrating Kampilideva and Kumara Ramanatha’s victories against Delhi.
-
-### History Books
-
-* **K. A. Nilakanta Sastri**, *A History of South India: From Prehistoric Times to the Fall of Vijayanagar* (Oxford University Press).
-* **Robert Sewell**, *A Forgotten Empire (Vijayanagar): A Contribution to the History of India* (1900).
-* **R. Narasimhachar**, *"Madhavacharya and His Younger Brothers,"* *Indian Antiquary*, Vol. 45 (1916) — Key research paper that pieced together Madhavacharya/Vidyaranya’s timeline.
-* **A. K. Shastry**, *A History of Sringeri* (1982) — Uses the Sringeri *matha* *kaditas* to trace Vidyaranya’s *sannyasa* and return from Varanasi.
-* **Burton Stein**, *Vijayanagara* (The New Cambridge History of India, Cambridge University Press).
+### Secondary Sources
+- **K. A. Nilakanta Sastri**, *A History of South India* (1955)
+- **Suryanath U. Kamath**, *A Concise History of Karnataka* (1980)
+- **P. B. Desai (ed.)**, *A History of Karnataka* (1970)
+- **N. Venkataramanayya**, *Vijayanagara: Origin of the City and the Empire* (1933)
+- **Hermann Kulke**, "Maharajas, Mahants and Historians: Reflections on the Historiography of Early Vijayanagara and Sringeri" (1985)
+- **R. Narasimhachar**, "Madhavacharya and His Younger Brothers", *Indian Antiquary*, Vol. 45 (1916)
+- **A. K. Shastry**, *A History of Sringeri* (1982)
