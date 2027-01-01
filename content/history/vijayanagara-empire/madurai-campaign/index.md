@@ -44,7 +44,7 @@ When Kampana finally launched his main offensive around **1370 CE**, two major t
 
 ## *Madhura Vijayam*: History Through a Queen’s Eyes
 
-What makes Kumara Kampana’s campaign truly unforgettable isn't just the military victory—it’s the poem written about it.
+What makes Kumara Kampana’s campaign truly unforgettable isn't just the military victory — it’s the poem written about it.
 
 ![Unforgettable Epic Poem: MaduraVijayam](gangadevi.png)
 
@@ -56,7 +56,7 @@ Gangadevi doesn't just give us dry dates and troop movements. She brings the emo
 
 She then hands Kampana the **ancient sword of the Pandya kings**, urging him to march south and restore order.
 
-The story of the book itself is almost as dramatic as the campaign. *Madhura Vijayam* was lost to time for centuries until a single, damaged palm-leaf manuscript was rediscovered in **Trivandrum (Kerala)** and finally published in **1916**. Even today, the very last section of the poem is still missing.
+The story of the book itself is almost as dramatic as the campaign. *Madhura Vijayam* was lost to time for centuries until a single, damaged palm-leaf manuscript was rediscovered in **Trivandrum (Kerala)** and finally published in **1916**.
 
 ## Why This Campaign Mattered
 
