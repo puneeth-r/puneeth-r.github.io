@@ -9,8 +9,8 @@ params:
   ShowPostNavLinks: true
   mainSections: ["history"]
   homeInfoParams:
-    Title: "Hi, I'm Puneeth R"
-    Content: "Notes, essays, and things I want to share."
+    Title: "Puneeth R"
+    Content: "Software engineering leader based in Bengaluru, India. Writing about history, engineering, and ideas worth sharing."
 
 menu:
   main:

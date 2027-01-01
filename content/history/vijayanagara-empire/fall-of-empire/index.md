@@ -59,7 +59,7 @@ On paper, Vijayanagara looked unstoppable:
 * **Sheer Strength:** The Vijayanagara army outnumbered the combined Sultanate forces in both infantry and cavalry.
 * **Early Momentum:** In the first few hours of the battle, Vijayanagara actually had the upper hand. Rama Raya’s brothers, **Tirumala** and **Venkatadri**, pushed the Sultanate flanks back, and Rama Raya himself directed the center from a royal palanquin, handing out gold and encouraging his men.
 
-## The Betrayal That Changed History
+## Cannons and a recorded Betrayal That Changed History
 
 Just when victory seemed within reach, two things shattered the Vijayanagara lines:
 
