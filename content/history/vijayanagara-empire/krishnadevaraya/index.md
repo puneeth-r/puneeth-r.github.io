@@ -7,7 +7,7 @@ categories: ["History"]
 description: "How Krishnadevaraya escaped a plot to blind him, defeated the Gajapatis of Odisha, partnered with the Portuguese, showered Tirupati with grants, and led Vijayanagara to its absolute peak."
 ---
 
-If you ask anyone in South India to name one Vijayanagara king, the answer is almost always **Krishnadevaraya**.
+If you ask anyone in India to name one Vijayanagara king, the answer is almost always **Krishnadevaraya**.
 
 Ruling from **1509 to 1529 CE**, he took an empire that was surrounded by enemies and turned it into one of the richest, strongest, and most respected kingdoms in the world. He was undefeated on the battlefield, a gifted poet, a shrewd trader, and—thanks to foreign travelers who actually met him—one of the few medieval Indian kings whose personality we know up close.
 
