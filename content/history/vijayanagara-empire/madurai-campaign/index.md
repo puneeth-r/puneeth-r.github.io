@@ -1,6 +1,6 @@
 ---
 title: "Kumara Kampana’s Madurai Campaign"
-date: 2027-01-01T12:30:00+05:30
+date: 2026-12-28T12:30:00+05:30
 draft: false
 tags: ["Vijayanagara Empire", "Indian History", "Karnataka History", "Tamil Nadu History", "Kumara Kampana", "Madhura Vijayam"]
 categories: ["History"]

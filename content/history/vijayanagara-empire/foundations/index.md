@@ -1,6 +1,6 @@
 ---
 title: "Before Hampi: How the Vijayanagara Empire Was Born"
-date: 2027-01-01T00:00:00+05:30
+date: 2026-12-27T00:00:00+05:30
 draft: false
 tags: ["Vijayanagara Empire", "Indian History", "Karnataka History", "Hoysalas", "Vidyaranya", "Kampili"]
 categories: ["History"]
